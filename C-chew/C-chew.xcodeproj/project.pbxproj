@@ -26,6 +26,8 @@
 		6BA8F3082E5D88DA007EB36F /* Exceptions for "C-chew" folder in "C-chew" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
+				"2-1-test.c",
+				ch3.c,
 				main.c,
 			);
 			target = 6BA8F2FB2E5D88A1007EB36F /* C-chew */;
